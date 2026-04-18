@@ -13,7 +13,12 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.travel-book",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Let Travel Book import photos to turn into stickers.",
+        "NSCameraUsageDescription": "Let Travel Book take new photos to add to your notebook."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -25,6 +30,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Travel Book needs access to your photos so you can drop them into your notebook.",
+          "cameraPermission": "Travel Book uses the camera so you can capture memories directly into your notebook."
+        }
+      ],
+      "expo-sqlite"
+    ]
   }
 }

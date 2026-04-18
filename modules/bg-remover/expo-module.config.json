@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["BgRemoverModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.bgremover.BgRemoverModule"]
+  }
+}
